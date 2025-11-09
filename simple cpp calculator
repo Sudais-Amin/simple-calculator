@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+   float a,b;
+   char op;
+   cout<<"**************************************************"<<endl;
+   cout<<"enter 1st number:  "; cin>>a; cout<<endl;
+   cout<<"enter 2nd number:  "; cin>>b;
+   cout<<"enter the opretor which you want to perform: "<<endl; cin>>op;
+   cout<<"_________________________________________________"<<endl;
+   
+switch(op)
+    {
+    	case '+' :
+    		cout<<a+b;
+    		break;
+    	case '-' :
+		    cout<<a-b;
+		    break;
+		case '*':
+		    cout<<a*b;
+		    
+		case '/' :
+		    cout<<a/b;
+			break;
+	    default:
+		     cout<<"invalid operator!";
+			 break;			
+	}
+   return 0;
+}
